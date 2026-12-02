@@ -1,0 +1,18 @@
+AC编号 | 状态项 | 期望值 | 实测值 | 证据文件
+AC1 | 驳回类型数量 | >= 8 种 | 11 种（R01, R02, R03, R04, R05, R06, R07, R08, R09, R10, R11） | docs/reject-checklist.md
+AC2 | 每类四段齐全 | 每种类型含 典型表现/自查方法/修改方式/申诉材料要点 | 全部四段齐全 | docs/checks/check-run.log
+R01 | 四段齐全（R01 类目不符） | 典型表现/自查方法/修改方式/申诉材料要点 均非空 | 四段齐全 | docs/reject-checklist.md
+R02 | 四段齐全（R02 隐私指引或用户协议不完整） | 典型表现/自查方法/修改方式/申诉材料要点 均非空 | 四段齐全 | docs/reject-checklist.md
+R03 | 四段齐全（R03 诱导分享或诱导关注） | 典型表现/自查方法/修改方式/申诉材料要点 均非空 | 四段齐全 | docs/reject-checklist.md
+R04 | 四段齐全（R04 登录前无法体验核心功能） | 典型表现/自查方法/修改方式/申诉材料要点 均非空 | 四段齐全 | docs/reject-checklist.md
+R05 | 四段齐全（R05 用户发布内容缺少审核机制） | 典型表现/自查方法/修改方式/申诉材料要点 均非空 | 四段齐全 | docs/reject-checklist.md
+R06 | 四段齐全（R06 虚拟支付违规） | 典型表现/自查方法/修改方式/申诉材料要点 均非空 | 四段齐全 | docs/reject-checklist.md
+R07 | 四段齐全（R07 资质证照缺失或与类目不符） | 典型表现/自查方法/修改方式/申诉材料要点 均非空 | 四段齐全 | docs/reject-checklist.md
+R08 | 四段齐全（R08 名称、头像、简介与实际功能不符） | 典型表现/自查方法/修改方式/申诉材料要点 均非空 | 四段齐全 | docs/reject-checklist.md
+R09 | 四段齐全（R09 获取用户信息未告知用途） | 典型表现/自查方法/修改方式/申诉材料要点 均非空 | 四段齐全 | docs/reject-checklist.md
+R10 | 四段齐全（R10 诱导下载或跳转外链） | 典型表现/自查方法/修改方式/申诉材料要点 均非空 | 四段齐全 | docs/reject-checklist.md
+R11 | 四段齐全（R11 未提供测试账号与审核路径） | 典型表现/自查方法/修改方式/申诉材料要点 均非空 | 四段齐全 | docs/reject-checklist.md
+AC3 | 申诉材料要点独立成节 | 存在独立《申诉材料要点》一节且有实质内容 | 第二节《申诉材料要点汇总》存在，且 11 类各自含申诉材料要点 | docs/reject-checklist.md
+AC3-A | 申诉材料类型覆盖 | 覆盖截图/录屏/资质文件/整改说明/复审路径 | 五类均覆盖 | docs/reject-checklist.md
+AC-校验 | 校验脚本输出 | 打印 CHECKLIST_OK 且退出码 0 | CHECKLIST_OK，EXIT=0 | docs/checks/check-run.log
+AC-案例表 | 驳回案例登记表模板 | 列含 日期/驳回原文/类型/整改动作/复审结果 且说明补充方式 | 模板与维护约定已具备 | docs/reject-checklist.md
